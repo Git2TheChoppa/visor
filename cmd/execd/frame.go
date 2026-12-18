@@ -19,7 +19,7 @@ package main
 import (
 	"fmt"
 
-	zap "github.com/zap-proto/go"
+	zap "zap-proto.io/go"
 )
 
 // Ops. One byte on the wire, stable forever: a number is never reused.

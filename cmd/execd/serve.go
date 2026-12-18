@@ -23,7 +23,7 @@ import (
 	"os/exec"
 	"sync"
 
-	zap "github.com/zap-proto/go"
+	zap "zap-proto.io/go"
 	"golang.org/x/sys/unix"
 )
 
