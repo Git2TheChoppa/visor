@@ -1,4 +1,4 @@
-FROM golang:1.22.11
+FROM golang:1.27
 
 # Compile the tests during build to save time during testing.
 ENV GOROOT=/usr/local/go

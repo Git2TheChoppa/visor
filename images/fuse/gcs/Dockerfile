@@ -1,4 +1,4 @@
-FROM golang:1.24-bullseye AS builder
+FROM golang:1.27-bullseye AS builder
 
 # Install gcsfuse from GitHub
 RUN go install github.com/googlecloudplatform/gcsfuse/v2@latest

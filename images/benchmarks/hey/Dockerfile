@@ -1,4 +1,4 @@
-FROM golang:1.25 AS build
+FROM golang:1.27 AS build
 RUN CGO_ENABLED=0 go install github.com/rakyll/hey@latest
 RUN cp /go/bin/hey /hey
 
