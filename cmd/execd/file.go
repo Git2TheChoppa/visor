@@ -25,8 +25,8 @@ import (
 	"slices"
 	"strings"
 
-	zap "zap-proto.io/go"
 	"golang.org/x/sys/unix"
+	zap "zap-proto.io/go"
 )
 
 const (

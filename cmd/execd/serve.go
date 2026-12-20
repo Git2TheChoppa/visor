@@ -23,8 +23,8 @@ import (
 	"os/exec"
 	"sync"
 
-	zap "zap-proto.io/go"
 	"golang.org/x/sys/unix"
+	zap "zap-proto.io/go"
 )
 
 const (
